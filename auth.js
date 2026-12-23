@@ -186,7 +186,7 @@ export function initAuth() {
     if (loginBtn) loginBtn.onclick = () => loginWithGoogle();
     if (logoutBtn) logoutBtn.onclick = () => signOut(auth);
 
-    const adminEmails = ["seannakhonboy@gmail.com", "zainlawilmail@gmail.com"];
+    const adminEmails = ["thidapath.a@gmail.com", "zainlawilmail@gmail.com"];
 
     onAuthStateChanged(auth, (user) => {
         mountOwnerBell(user);
