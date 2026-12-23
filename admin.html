@@ -144,7 +144,7 @@ import { getFirestore, collection, onSnapshot, doc, getDoc, setDoc, updateDoc, d
 import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
 if (!window.showToast) { console.error('ไม่พบ ui-kit.js — ใช้ popup สำรองของเบราว์เซอร์'); window.showToast = m => window.alert(m); window.confirmBox = async m => window.confirm(m); }
 const db = getFirestore(app);
-const adminEmails = ["niti018@gmail.com", "zainlawilmail@gmail.com"];
+const adminEmails = ["thidapath.a@gmail.com", "zainlawilmail@gmail.com"];
 const $ = id => document.getElementById(id);
 const esc = s => s == null || s === '' ? '-' : String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
 const ms = d => d?.toMillis?.() ?? (d instanceof Date ? d.getTime() : 0);
